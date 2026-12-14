@@ -1,6 +1,6 @@
-// EMBERLINE — Ashfall Command: entrypoint that copies game/ and screenshots/ to the output
-// directory and writes dossier.json with the vendored make.fun library.
-// Run locally: MAKEFUN_OUTPUT_DIR=out node main.ts
+// EMBERLINE entrypoint: hands the static tactics game and its screenshots to
+// the grader output folder, then writes the dossier the judge reads.
+// Local run: MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
